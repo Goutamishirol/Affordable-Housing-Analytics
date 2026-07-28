@@ -1,0 +1,195 @@
+workbook,indicator_code,sheet_name,sheet_title,max_row,max_column,observations_extracted
+HC1-1-Housing-related-expenditure-of-households.xlsx,HC1.1,Figure HC 1.1.1,Figure HC1.1.1. Final household consumption expenditure by item,256,3551,585
+HC1-1-Housing-related-expenditure-of-households.xlsx,HC1.1,Figure HC1.1.2,Figure HC1.1.2. Housing expenditure as share of final consumption expenditure of households,138,1210,1254
+HC1-1-Housing-related-expenditure-of-households.xlsx,HC1.1,Figure HC 1.1.3,"Figure HC1.1.3. Breakdown of housing-related expenditure Components of housing related expenditure, % of final household consumption expenditure",67,24,226
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_1,HC1.2.1. Households' housing cost burden (mortgage and rent cost) as a share of disposable income,52,20,124
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_2,HC1.2.2. Housing cost burden of low- and middle-income households with a mortgage as a share of disposable income,145,34,127
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_3,HC1.2.3. Housing cost overburden rate among low-income owners (with mortgage) and tenants (private rent and subsidised rent),151,26,266
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_4,"HC1.2.4. Total housing cost overburden rate among low-income households, by tenure",149,30,81
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A1,"HC1.2.A1. Households' housing cost burden (mortgage and rent cost) as a share of disposable income, by tenure type and by year",148,53,1084
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A1_a,"HC1.2.1.a Households' housing cost burden (mortgage and rent cost) as a share of disposable income, by year",75,53,532
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A2,"HC1.2.A2. Housing cost burden of low- and middle income households as share of disposable income, by quintile, tenure type and year",183,76,3882
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A3,"HC1.2.A3. Housing cost overburden rates by quintile, tenure type and year",177,4629,4895
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A3_a,HC1.2.A3_a Housing cost overburden rates by tenure type and year,178,41,1378
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A3_b,HC1.2.A3_b Housing cost overburden rates among low-income population by year,63,16,509
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A3_c,HC1.2.A3_c Housing cost overburden rates by year,63,16,528
+HC1-2-Housing-costs-over-income.xlsx,HC1.2,HC12_A4,"HC1.2.A4. Total housing cost overburden rate, by income, tenure type and year",185,76,5501
+HC1-3-Ability-of-households-keep-dwelling-warm.xlsx,HC1.3,HC1.3.1,HC1.3.1. Share of households with difficulties to keep dwelling warm,39,20,60
+HC1-3-Ability-of-households-keep-dwelling-warm.xlsx,HC1.3,HC1.3.2,HC1.3.2. Tenure structure of low-income households with difficulties to keep dwelling warm,83,31,120
+HC1-3-Ability-of-households-keep-dwelling-warm.xlsx,HC1.3,HC1.3.A1,"HC1.3.A1. Share of households across the income distribution with difficulties to keep dwelling warm, by year",72,76,2170
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.1,Figure HC1.4.1. Share of people concerned about being able to find/maintain adequate housing,38,138,29
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.2,"Figure HC1.4.2. Share of people concerned about being able to find/maintain adequate housing by gender, tenure, income quintile and age.",76,138,254
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.3,Figure HC1.4.3. Share of respondents reporting that they struggled to pay their rent or mortgage,78,28,32
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.4,Figure HC1.4.4. Share of respondents reporting that they were likely to leave their accommodation due to affordability concerns,81,28,32
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.5,Figure HC1.4.5. Share of respondents reporting a willingness to pay additional taxes to benefit from better housing supports,30,138,29
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,HC1.4.6,Figure HC1.4.6. Share of tenants and homeowners reporting a willingness to pay additional taxes to benefit from better housing supports,31,137,57
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,q3f_age,ctrcode,447,14,165
+HC1-4-Subjective-measures-on-housing.xlsx,HC1.4,q18f_overall,ctrcode,28,6,35
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.1,HC2.1.1. Average number of rooms per household member among homeowners,66,20,76
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.2,HC2.1.2. Number of rooms per household member in low-income households by tenure type,62,27,134
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.3,HC2.1.3. Overcrowding rates in households across the income distribution,77,26,164
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.4,"HC2.1.4. Overcrowding rates of low and middle-income households, by tenure type",71,33,289
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.5,"HC2.1.5. Overcrowding rates among the low-income population, by age group",51,24,117
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A1,"HC2.1.A1. Average number of rooms per household member, by tenure and year",246,23,2359
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A2,"HC2.1.A2. Average number of rooms per household member, by tenure, quintile and year",247,56,4670
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A3,"HC2.1.A3. Overcrowding rates in households, by quintile of the income distribution and year",250,16384,2839
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A3_a,"HC2.1.A3.a Overcrowding rates in households, by year",72,16,529
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A4,"HC2.1.A4. Overcrowding rates across the income distribution, by tenure type and year",248,69,6869
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A5,"HC2.1.A5. Overcrowding rates among the low-income population, by age group and year",164,74,1656
+HC2-1-Living-space.xlsx,HC2.1,HC2.1.A5_a,"HC2.1.A5. Overcrowding rates among the low-income population, by year",71,16,515
+HC2-2-Households-without-flushing-toilet.xlsx,HC2.2,HC2.2.1,"HC2.2.1. Share of poor households without a flushing toilet, 2024 or latest year available",50,17,38
+HC2-2-Households-without-flushing-toilet.xlsx,HC2.2,HC2.2.2,"HC2.2.2. Tenure structure of poor households without a flushing toilet, 2024 or latest year available, selected countries",81,32,34
+HC2-2-Households-without-flushing-toilet.xlsx,HC2.2,HC2.2.A1,"HC2.2.A1. Share of households without a flushing toilet, by poverty and year",167,16,915
+HC2-3-Severe-housing-deprivation.xlsx,HC2.3,HC2.3.1,"HC2.3.1. Housing deprivation across the income distribution, 2024 or latest year available",49,20,71
+HC2-3-Severe-housing-deprivation.xlsx,HC2.3,HC2.3.2,"HC2.3.2. Tenure structure of housing deprivation, 2024 or latest year available",35,27,28
+HC2-3-Severe-housing-deprivation.xlsx,HC2.3,HC2.3.A1,"HC2.3.A1. Housing deprivation across the income distribution, by year",258,17,2195
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,HC3.1.1,Figure HC3.1.1. The distribution of homelessness varies considerably across countries.,59,73,78
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,HC3.1.2,"Figure HC3.1.2. Women typically account for a smaller share of people considered homelessness in national statistics, driven in part by how homelessness is defined and counted.",39,98,32
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,HC3.1.3,"Figure HC3.1.3. Development of homelessness in selected countries, 2017-2023 (or latest year available)",418,43,69
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,HC3.1.4,Figure HC3.1.4. Homelessness trends in selected countries,418,56,115
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,Table_HC3.1.1,"Table HC3.1.1. Inclusion of children and temporary accommodation for victims of domestic violence, asylum seekers and refugees in the headline estimate of homelessness",122,50,0
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,Table_HC3.1.A1,Table HC3.1.A1: Estimates of homelessness and breakdown by ETHOS Light category,254,76,648
+HC3-1-Population-experiencing-homelessness.xlsx,HC3.1,Table_HC3.1.A2,"Table HC3.1.A2: Estimated number of people experiencing homelessness around 2010, 2015, 2018, and 2023 or latest year",77,42,99
+HC3-3-Evictions.xlsx,HC3.3,HC3.3.1,Figure HC3.3.1. Evictions procedures,50,19,42
+HC3-3-Evictions.xlsx,HC3.3,HC3.3.2,Figure HC3.3.2 Evictions procedures relative to pre-pandemic levels,32,17,26
+HC3-3-Evictions.xlsx,HC3.3,HC3.3.3,Table HC3.3.3 Restrictions on evictions introduced in response to the COVID-19 pandemic: Selected countries,90100,2312,38
+HC3-3-Evictions.xlsx,HC3.3,HC3.3.1A,"Table HC3.3.1A. Eviction procedures: Development, definition and sources",58,21,530
+HC4-1-Housing-outcomes-people-with-disabilities.xlsx,HC4.1,HC4.1.1,HC4.1.1 Around one in four people report a moderate vs. severe level of disability in OECD and EU countries,61,21,126
+HC4-1-Housing-outcomes-people-with-disabilities.xlsx,HC4.1,HC4.1.2,"HC4.1.2. Most people with disabilities live in owner-occupied housing, on average",50,22,228
+HC4-1-Housing-outcomes-people-with-disabilities.xlsx,HC4.1,HC4.1.3,HC4.1.3. People with disabilities are more likely than people without disabilities to be overburdened by housing costs,44,18,128
+HC4-1-Housing-outcomes-people-with-disabilities.xlsx,HC4.1,HC4.1.4 - Panel A,HC4.1.4 People with disabilities are less likely than people without disabilities to live in overcrowded dwellings,45,18,73
+HC4-1-Housing-outcomes-people-with-disabilities.xlsx,HC4.1,HC4.1.4 - Panel B,"HC4.1.4. Among the working-age population, people with disabilities are more likely to live alone compared to people without disabilities",43,15,74
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM 1.1.1,Figure HM 1.1.1. Dwellings per thousand inhabitants,238,28,170
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM1.1.2,Figure HM 1.1.2. Vacant dwellings and seasonal/holiday homes in selected countries,75,44,85
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM1.1.3,Figure HM1.1.3. Dwelling stock in urban and rural areas,87,38,79
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM1.1.4,Figure HM1.1.4. Housing construction,142,50,147
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM1.1.A1,"Table HM1.1.A1. Total housing stock in OECD and EU countries, selected years",81,13,500
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,HM1.1.A2 ,Table HM1.1.A2. Housing construction,104,31,433
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,Total_linked & notes,Total number of dwelling units,40,11,278
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,total_incl population,Total number of dwelling units,42,17,491
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,Vacant,Total number of vacant dwelling units,40,11,150
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,Urban-rural,Total number of dwelling units in urban and rural areas,43,23,275
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,tenures year 1 ,Owner-occupied dwellings,38,10,97
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,tenures year 2 ,Owner-occupied dwellings,37,10,116
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,tenures year 3,Owner-occupied dwellings,38,10,176
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,tenures year 4,Owner-occupied dwellings,37,10,70
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,Population Eurostat,Population on 1 January by age and sex [demo_pjan],82,21,593
+HM1-1-Housing-stock-and-construction.xlsx,HM1.1,Population OECD,Population on 1 January,33,44,19
+HM1-2-Housing-prices.xlsx,HM1.2,Reference_data,1996-Q1,136,3,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1,"HM1.2.1. Development of house prices, OECD average, 1996-2025",380,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1b,"HM1.2.1. Development of house prices, EA average (1), 1996-2025",325,51,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.2,HM1.2.2. House prices have increased in most OECD countries since 2010,134,101,681
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 AUS,"HM1.2.1. Development of house prices, Australia, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 AUT,"HM1.2.1. Development of house prices, Austria, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 BEL,"HM1.2.1. Development of house prices, Belgium, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 CAN,"HM1.2.1. Development of house prices, Canada, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 CHL,"HM1.2.1. Development of house prices, Chile, 2002-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 COL,"HM1.2.1. Development of house prices, Colombia, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 CZE,"HM1.2.1. Development of house prices, Czechia, 2008-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 DEU,"HM1.2.1. Development of house prices, Germany, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 DNK,"HM1.2.1. Development of house prices, Denmark, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 EST,"HM1.2.1. Development of house prices, Estonia, 2005-2025",215,51,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 FIN,"HM1.2.1. Development of house prices, Finland, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 FRA,"HM1.2.1. Development of house prices, France, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 GRC,"HM1.2.1. Development of house prices, Greece, 1997-2025",216,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 HUN,"HM1.2.1. Development of house prices, Hungary, 2007-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 ISL,"HM1.2.1. Development of house prices, Iceland, 2005-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 IRL,"HM1.2.1. Development of house prices, Ireland, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 ISR,"HM1.2.1. Development of house prices, Israel, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 ITA,"HM1.2.1. Development of house prices, Italy, 1996-2025",121,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 JPN,"HM1.2.1. Development of house prices, Japan, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 KOR,"HM1.2.1. Development of house prices, Korea, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 LVA,"HM1.2.1. Development of house prices, Latvia, 2006-2024",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 LTU,"HM1.2.1. Development of house prices, Lithuania, 2006-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 LUX ,"HM1.2.1. Development of house prices, Luxembourg, 2007-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 NLD,"HM1.2.1. Development of house prices, Netherlands, 1996-2025",216,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 NZL ,"HM1.2.1. Development of house prices, New Zealand, 1996-2025",216,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 NOR,"HM1.2.1. Development of house prices, Norway, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 POL,"HM1.2.1. Development of house prices, Poland, 2010-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 PRT,"HM1.2.1. Development of house prices, Portugal, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 SVK,"HM1.2.1. Development of house prices, Slovak Republic, 2005-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 ESP,"HM1.2.1. Development of house prices, Spain, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 SWE,"HM1.2.1. Development of house prices, Sweden, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 CHE,"HM1.2.1. Development of house prices, Switzerland, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 TUR,"HM1.2.1. Development of house prices, Türkiye, 2010-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 GBR,"HM1.2.1. Development of house prices, United Kingdom, 1996-2025",215,50,0
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.1 USA,"HM1.2.1. Development of house prices, United States, 1996-2025",215,50,67
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.A1,"HM1.2.A1. Real house price index, 1996-2024",110,36,1001
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.A2,"HM1.2.A2. Price-to-income ratio, 1996-2024",120,35,938
+HM1-2-Housing-prices.xlsx,HM1.2,HM1.2.A3,"HM1.2.A3. Real rent price index, 1996-2024",133,57,1113
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.1,HM1.3.1. Housing tenure distribution,55,22,200
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.2,HM1.3.2. Share of homeowners across the income distribution,64,28,210
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.3,HM1.3.3. Housing tenure among low-income households,56,20,199
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.4,HM1.3.4. Share of people living in owned dwellings across age groups,60,27,164
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.5,"HM1.3.5. Share of people aged 30-49 living in owned dwellings, between 2010 and 2024",62,25,82
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A1,"HM1.3.A1. Housing tenure distribution, by year",256,17,2791
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A2,"HM1.3.A2. Housing tenures, by year",243,17,2819
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A3,"HM1.3.A3. Share of home owner households across the income distribution, by years",253,47,2858
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A4,"HM1.3.A4. Housing tenure across the income distribution, by year",232,81,12959
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A5,"HM1.3.A5. Income distribution within housing tenures, by year",228,174,12046
+HM1-3-Housing-tenures.xlsx,HM1.3,HM1.3.A6,"HM1.3.A5. housing tenures within age distribution, by year",225,159,10437
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.1,HM1.4.1. Share of population living alone,46,18,164
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.2,HM1.4.2. Living arrangements of youth,105,21,205
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.3,HM1.4.3. Share of senior population living in private households by household type,216,30,123
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.4,HM1.4.4. Share of population living alone by gender,46,15,82
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.A1,HM1.4.A1. Share of population living alone by age group,193,17,2347
+HM1-4-Living-arrangements-age-groups.xlsx,HM1.4,HM1.4.A2,HM1.4.A2. Share of senior population by household type,155,17,1729
+HM1-5-Housing-stock-by-dwelling-type.xlsx,HM1.5,HM 1.5.1,Figure HM1.5.1 Residential dwelling stock by dwelling type,59,24,171
+HM1-5-Housing-stock-by-dwelling-type.xlsx,HM1.5,HM1.5.A1,"HM1.5.A1. Residential dwelling stock by dwelling type, by year",367,27,3161
+PH1-1-Policy-instruments-and-level-of-governance.xlsx,PH1.1,Figure PH1.1.1,PH.1.1.1. Overview of housing policy instruments,39,19,0
+PH1-1-Policy-instruments-and-level-of-governance.xlsx,PH1.1,Figure PH1.1.1b_COVID,"PH.1.1.1b. In response to COVID-19, many countries introduced new housing support measures, or modified existing measures",39,19,0
+PH1-1-Policy-instruments-and-level-of-governance.xlsx,PH1.1,Table PH1.1.1,Table PH1.1.1. The lead housing ministry varies considerably across countries,32,12,2
+PH1-1-Policy-instruments-and-level-of-governance.xlsx,PH1.1,Figure PH1.1.2,Figure PH1.1.2. Public investment in housing and community amenities,144,26,0
+PH1-1-Policy-instruments-and-level-of-governance.xlsx,PH1.1,Table PH1.1.2,Table PH1.1.2: Overview of existing measures and level of governance,68,19,452
+PH1-2-housing-policy-objectives.xlsx,PH1.2,Figure_PH1.2.1,Figure PH 1.2.1. Overview of main policy objectives in OECD and EU countries,20,18,0
+PH1-2-housing-policy-objectives.xlsx,PH1.2,Table_PH1.2.1,Table 1.2.1: Overview of main housing policy objectives in OECD and EU countries,56,1911,278
+PH1-2-housing-policy-objectives.xlsx,PH1.2,Table_PH1.2.2,Table PH1.2.2: Main obstacles to ensure access to affordable housing,90,5,42
+PH1-2-housing-policy-objectives.xlsx,PH1.2,Appendix Table_PH1.2.1A,Table PH 1.2.1A. Main housing policy objectives,459,188,222
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Figure PH2.1.1,Figure PH 2.1.1: Public spending on grants and financial support to home buyers and homeowners,46,33,65
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.1,Table PH 2.1.1: Grants to home buyers: Overview of existing measures,76,19,367
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.2,"Table PH 2.1.2: Subsidised mortgages, mortgage guarantees and loans for home buyers: Overview of existing measures",101,16382,549
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.3,Table PH 2.1.3: Mortgage relief for over-indebted home owners: Overview of existing measures,45,9,126
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.4,Table PH 2.1.4: Tax relief supporting access to home-ownership: overview of existing measures,89,10,387
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.5,Table PH2.1.5 Support measures for existing and prospective homeowners in response to the COVID-19 pandemic,45,19,125
+PH2-1-Public-spending-support-to-homebuyers.xlsx,PH2.1,Table PH 2.1.6,Table PH 2.1.3: Changes to existing measures since 2020,31,4,59
+PH3-1-Public-spending-on-housing-allowances.xlsx,PH3.1,Figure_PH 3.1.1,Figure PH 3.1.1. Public spending on housing allowances in OECD countries,80,41,56
+PH3-1-Public-spending-on-housing-allowances.xlsx,PH3.1,Figure_PH 3.1.2,Figure PH 3.1.2. Spending on housing allowances by type of housing related costs covered,68,75,72
+PH3-1-Public-spending-on-housing-allowances.xlsx,PH3.1,Table_PH 3.1.1_COVID,Table PH 3.1.1. COVID-related housing allowances in selected OECD countries,29,27,73
+PH3-1-Public-spending-on-housing-allowances.xlsx,PH3.1,Annex I. Table PH3.1.A1,ANNEX I.,48,10,88
+PH3-1-Public-spending-on-housing-allowances.xlsx,PH3.1,Table_PH 3.1.A2,PH 3.1.1.A. Total government spending on housing allowances in selected OECD countries,50,36,115
+PH3-2-Key-characteristics-of-housing-allowances.xlsx,PH3.2,PH3.2.1,Table PH3.2.1: Characteristics of housing allowances - availability across tenures and details on eligibility,116,20,831
+PH3-2-Key-characteristics-of-housing-allowances.xlsx,PH3.2,PH3.2.2,Table PH3.2.2: Characteristics of housing allowances - covered costs and rules determining the benefit's amount,109,15,700
+PH3-2-Key-characteristics-of-housing-allowances.xlsx,PH3.2,PH3.2.3_COVID,Table PH3.2.3: Characteristics of housing allowances introduced and/or modified in response to the COVID-19 pandemic,46,12,96
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.1,PH3.3.1. Share of households receiving a housing allowance,47,18,64
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.2,"PH3.3.2. Tenure structure of low-income households receiving housing allowance, selected countries",78,18,107
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.3,"PH3.3.3. Rent allowance as a share of household earnings, 2024",48,17,84
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.4,PH3.3.4. Marginal effective tax rates and the impact of rent allowance withdrawal,57,19,80
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.A1,"PH3.3.A1. Share of households receiving a housing allowance, by year",219,18,2348
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.A2,"PH3.3.A2. Tenure structure of households receiving a housing allowance, by income quintile, 2024 or latest year available",163,15,428
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.A3,"PH3.3.3. Rent allowance as a share of household earnings, 2024",71,14,316
+PH3-3-Recipients-payment-rates-housing-allowances.xlsx,PH3.3,PH3.3.A4,"PH3.3.A4. Marginal effective tax rates and the impact of rent allowance withdrawal, 2024",187,14,590
+PH4-1-Public-spending-social-rental-housing.xlsx,PH4.1,Figure PH 4.1.1,Figure PH 4.1.1 Public spending on supporting social rental housing in selected OECD countries,80,25,64
+PH4-1-Public-spending-social-rental-housing.xlsx,PH4.1,Figure PH 4.1.2,Figure PH 4.1.2 Recent trends in public spending on supporting social rental housing in selected OECD countries,34,17,8
+PH4-1-Public-spending-social-rental-housing.xlsx,PH4.1,Table PH4.1.A1,Table PH 4.1.A1: Social housing measures with available expenditure data,116,35,54
+PH4-2-Social-rental-housing-stock.xlsx,PH4.2,Figure PH4.2.1,Figure PH4.2.1 Relative size of the social rental housing stock,60,16,66
+PH4-2-Social-rental-housing-stock.xlsx,PH4.2,Figure PH4.2.2,Figure PH4.2.2: Providers of social rental housing,49,20,161
+PH4-2-Social-rental-housing-stock.xlsx,PH4.2,Figure PH4.2.3,Figure PH4.2.3 Social rental housing stock: trends over time,53,23,115
+PH4-2-Social-rental-housing-stock.xlsx,PH4.2,Table PH4.2.A1,Table PH4.2.1A: Social rental dwellings,89,20,168
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.1,Table PH4.3.1: Social rental housing: Definitions and overview,80,4,90
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.2,Table PH4.3.2: Rents in social rental housing,62,9,147
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.3,Table PH4.3.3: Social rental housing eligibility criteria¹,49,7,157
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.4,Table PH4.3.4: Details on eligibility re-assessment for social housing,46,5,70
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.5,Table PH4.3.5: Social rental housing: Criteria for priority allocation to eligible recipients¹,48,10,226
+PH4-3-Characteristics-of-social-rental-housing.xlsx,PH4.3,PH 4.3.6,Table PH4.3.6. Social housing measures introduced and/or modified in response to the COVID-19 pandemic.,26,8,79
+PH5-1-Measures-financing-affordable-housing-development.xlsx,PH5.1,PH5.1.1,Table PH 5.1: Measures financing affordable housing development: Overview of existing measures,64,10,378
+PH5-1-Measures-financing-affordable-housing-development.xlsx,PH5.1,PH5.1.2,Table PH 5.1.2: Recent changes to measures to finance affordable housing development,18,6,45
+PH5-1-Measures-financing-affordable-housing-development.xlsx,PH5.1,PH5.1.3,Table PH 5.1.3: Emergency support measures to finance affordable housing development in response to the COVID-19 pandemic,17,6,35
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.1,Table PH 6.1.1: Rents control in the private rental sector,62,14,223
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.2,Table PH 6.1.2: Lease features in the private rental sector,61,9,125
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.3,Table PH 6.1.3: Tenant-landlord relations in the private rental sector,59,14,401
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.4,Table PH 6.1.4: Regulations regarding the quality of rental housing,83,15,273
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.5,Table PH 6.1.5: Measures to regulate short-term holiday rental dwellings,60,14,218
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.6,Table PH6.1.6 Support measures in the private rental market in response to the COVID-19 pandemic,43,6,102
+PH6-1-Rental-regulation.xlsx,PH6.1,PH6.1.7,Table PH6.1.7. Recent regulatory developments in the private rental market,21,2,4
+PH7-1-Measures-financing-improvements-regeneration.xlsx,PH7.1,Figure PH7.1,Figure PH 7.1: Measures to finance housing improvements and regeneration: Overview of existing measures,70,38,81
+PH7-1-Measures-financing-improvements-regeneration.xlsx,PH7.1,Table PH 7.1,Table PH7.1.1. Measures to finance housing improvements and regeneration: Overview of existing measures,1695,115,1964

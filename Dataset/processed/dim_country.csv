@@ -1,0 +1,50 @@
+country_code,country_name,is_aggregate
+AUS,Australia,False
+AUT,Austria,False
+BEL,Belgium,False
+BRA,Brazil,False
+BGR,Bulgaria,False
+CAN,Canada,False
+CHL,Chile,False
+COL,Colombia,False
+CRI,Costa Rica,False
+HRV,Croatia,False
+CYP,Cyprus,False
+CZE,Czechia,False
+DNK,Denmark,False
+EU,EU,True
+EST,Estonia,False
+EA,Euro Area,True
+FIN,Finland,False
+FRA,France,False
+DEU,Germany,False
+GRC,Greece,False
+HUN,Hungary,False
+ISL,Iceland,False
+IRL,Ireland,False
+ISR,Israel,False
+ITA,Italy,False
+JPN,Japan,False
+KOR,Korea,False
+LVA,Latvia,False
+LTU,Lithuania,False
+LUX,Luxembourg,False
+MLT,Malta,False
+MEX,Mexico,False
+NLD,Netherlands,False
+NZL,New Zealand,False
+NOR,Norway,False
+OECD,OECD,True
+PER,Peru,False
+POL,Poland,False
+PRT,Portugal,False
+ROU,Romania,False
+SVK,Slovak Republic,False
+SVN,Slovenia,False
+ZAF,South Africa,False
+ESP,Spain,False
+SWE,Sweden,False
+CHE,Switzerland,False
+TUR,Turkiye,False
+GBR,United Kingdom,False
+USA,United States,False

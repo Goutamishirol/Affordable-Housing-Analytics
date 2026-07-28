@@ -1,0 +1,15 @@
+check_name,check_value
+manifest_indicators,27
+raw_workbooks_expected,27
+raw_workbooks_available,27
+sheets_profiled,194
+sheets_with_observations,152
+master_rows,123961
+numeric_observation_rows,109947
+text_observation_rows,14014
+countries_or_aggregates,49
+indicators_extracted,27
+rows_missing_country_code,0
+rows_missing_year,103504
+percent_rows_scaled_from_decimal,39301
+potential_duplicate_business_keys,8761
